@@ -28,7 +28,7 @@ Everything is non-blocking: timing uses rollover-safe `millis()` arithmetic inst
 
 | Calibration FSM (6 phases) | Timer FSM (4 modes) |
 |---|---|
-| ![Calibration FSM](media/calibration-fsm.jpg) | ![Timer FSM](media/timer-fsm.jpg) |
+| ![Calibration FSM](media/calibration-fsm.jpg) | ![Timer FSM](media/timer-fsm.png) |
 
 ## Adapting to lighting
 
